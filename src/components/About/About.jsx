@@ -6,10 +6,10 @@ const About = () => {
   return (
     <section className="about">
       <div className="about-left">
-        <h2>About NIO</h2>
+        <h2>About CAR</h2>
 
         <p>
-          NIO is revolutionizing mobility with innovative electric vehicles,
+          CAR is revolutionizing mobility with innovative electric vehicles,
           blending technology, sustainability, and luxury to promote a cleaner,
           smarter, more connected world.
         </p>
@@ -32,7 +32,7 @@ const About = () => {
         </div>
 
         <button className="about-btn">
-          About NIO <span>❯</span>
+          About CAR <span>❯</span>
         </button>
       </div>
 

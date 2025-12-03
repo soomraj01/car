@@ -10,17 +10,39 @@ import Header from './components/Header/Header'
 
 const App = () => {
   return (
-    <div className='hero'>
-      <Header/>
-      <Hero/>
-      <About/>
-      <CarSlider/>
-      <ComfortSection/>
-      <NewsSection/>
-      <CommunitySection/>
-      <Footer/>
-    </div>
+    <div className="app">
+      
+      <Header />
 
+      <section id="home">
+        <Hero />
+      </section>
+
+      <section id="about">
+        <About />
+      </section>
+
+      <section id="vehicles">
+        <CarSlider />
+      </section>
+
+      <section id="technology">
+        <ComfortSection />
+      </section>
+
+      <section id="news">
+        <NewsSection />
+      </section>
+
+      <section id="community">
+        <CommunitySection />
+      </section>
+
+      <section id="contact">
+        <Footer />
+      </section>
+
+    </div>
   )
 }
 

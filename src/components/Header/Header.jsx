@@ -4,20 +4,22 @@ import "./Header.css";
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
+  const closeMenu = () => setMenuOpen(false);
+
   return (
     <header className="header">
       <div className="nav-container">
 
         {/* LOGO */}
-        <h2 className="logo">NIO</h2>
+        <h2 className="logo">CAR</h2>
 
         {/* NAV LINKS */}
         <nav className={menuOpen ? "nav-links active" : "nav-links"}>
-          <a href="#">Home</a>
-          <a href="#">Vehicles</a>
-          <a href="#">Technology</a>
-          <a href="#">Community</a>
-          <a href="#">Contact</a>
+          <a href="#home" onClick={closeMenu}>Home</a>
+          <a href="#vehicles" onClick={closeMenu}>Vehicles</a>
+          <a href="#technology" onClick={closeMenu}>Technology</a>
+          <a href="#community" onClick={closeMenu}>Community</a>
+          <a href="#contact" onClick={closeMenu}>Contact</a>
         </nav>
 
         {/* CTA BUTTON */}

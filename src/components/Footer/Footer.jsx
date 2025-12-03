@@ -8,7 +8,7 @@ const Footer = () => {
 
         {/* Logo + Text */}
         <div className="footer-col">
-          <h2 className="footer-logo">NIO</h2>
+          <h2 className="footer-logo">CAR</h2>
           <p>
             Driving the future of smart, sustainable, and stylish electric mobility.
           </p>
@@ -49,7 +49,7 @@ const Footer = () => {
       </div>
 
       <div className="footer-bottom">
-        <p>© {new Date().getFullYear()} NIO. All Rights Reserved.</p>
+        <p>© {new Date().getFullYear()} CAR. All Rights Reserved.</p>
       </div>
     </footer>
   );

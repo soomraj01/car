@@ -5,7 +5,7 @@ const CommunitySection = () => {
   return (
     <div className="community-container">
       <div className="community-content">
-        <h2>Be Part of the Nio Community</h2>
+        <h2>Be Part of the CAR Community</h2>
 
         <p>
           Join a community that’s redefining what it means to drive. As a member
