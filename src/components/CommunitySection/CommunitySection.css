@@ -1,0 +1,82 @@
+.community-container {
+  width: 100%;
+  height: 650px;
+  border-radius: 30px;
+  background: url("../../../public/comfort/main1.png") center/cover no-repeat;
+  position: relative;
+  overflow: hidden;
+  margin: 60px 0px;
+  padding: 10px 40px;
+}
+
+/* Dark overlay */
+.community-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.community-content {
+  position: relative;
+  z-index: 2;
+  width: 90%;
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+}
+
+.community-content h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.community-content p {
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+
+/* Button */
+.community-btn {
+  background: white;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.community-btn span {
+  background: black;
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .community-container {
+    height: 380px;
+  }
+
+  .community-content h2 {
+    font-size: 26px;
+  }
+
+  .community-content p {
+    font-size: 14px;
+  }
+}

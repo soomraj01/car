@@ -1,0 +1,179 @@
+/* =============================
+   MAIN CONTAINER
+============================= */
+.comfort-container {
+  width: 100%;
+  padding: 50px 80px;
+}
+
+.comfort-title {
+  text-align: center;
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* =============================
+   TOP SECTION
+============================= */
+.comfort-top {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap; /* 🔥 Makes it responsive */
+}
+
+.comfort-big-img,
+.comfort-slider-box {
+  width: 48%; /* desktop */
+}
+
+.comfort-big-img {
+  border-radius: 20px;
+}
+
+.comfort-slider-box {
+  position: relative;
+}
+
+.comfort-slider-img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* Arrows */
+.arrow {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.arrow.left { left: 10px; }
+.arrow.right { right: 10px; }
+
+/* =============================
+   BOTTOM SECTION
+============================= */
+.comfort-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 60px;
+  flex-wrap: wrap; /* 🔥 Critical for mobile responsiveness */
+}
+
+.comfort-info {
+  width: 30%;
+}
+
+.comfort-info h3 {
+  font-size: 24px;
+}
+
+.comfort-info p {
+  opacity: 0.7;
+  margin-top: 10px;
+}
+
+/* Slider Area */
+.bottom-slider {
+  width: 30%;
+  position: relative;
+}
+
+/* Right-side image */
+.comfort-big-img2 {
+  width: 35%;
+  border-radius: 20px;
+}
+
+/* =============================
+   TABLET VIEW (900px)
+============================= */
+@media (max-width: 900px) {
+
+  .comfort-container {
+    padding: 40px 30px;
+  }
+
+  /* TOP becomes stacked */
+  .comfort-big-img,
+  .comfort-slider-box {
+    width: 100%;
+  }
+
+  /* BOTTOM goes 2-column */
+  .comfort-bottom {
+    justify-content: center;
+  }
+
+  .comfort-info,
+  .bottom-slider {
+    width: 48%;
+  }
+
+  .comfort-big-img2 {
+    width: 100%;
+  }
+}
+
+/* =============================
+   SMALL TABLET (768px)
+============================= */
+@media (max-width: 768px) {
+
+  .comfort-info,
+  .bottom-slider {
+    width: 100%;
+  }
+
+  .comfort-info {
+    text-align: center;
+  }
+
+  .comfort-bottom {
+    flex-direction: column;
+  }
+
+  .comfort-big-img2 {
+    width: 100%;
+  }
+}
+
+/* =============================
+   MOBILE VIEW (500px)
+============================= */
+@media (max-width: 500px) {
+
+  .comfort-container {
+    padding: 20px;
+  }
+
+  .comfort-title {
+    font-size: 20px;
+  }
+
+  .arrow {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+
+  .comfort-slider-box h3 {
+    font-size: 18px;
+  }
+
+  .comfort-slider-box p {
+    font-size: 14px;
+  }
+}
